@@ -24,11 +24,11 @@ The three layers communicate over **OSC (UDP, localhost:9000)**. The Processing 
 
 ```
   ┌─────────────────────────┐       OSC /synth/*        ┌─────────────────────────────┐
-  │   Processing GUI        │ ───────────────────────▶ │   SuperCollider (sclang)    │
+  │   Processing GUI        │ ───────────────────────▶  │   SuperCollider (sclang)    │
   │   (apple_juce_gui.pde)  │       OSC /plugin/*       │   karplus_strong.scd        │
-  │                         │ ───────────────────────▶ │                             │
+  │                         │ ───────────────────────▶  │                             │
   │  - Knobs & pads         │       OSC /note/on|off    │  Karplus-Strong SynthDef    │
-  │  - Macro modulation     │ ───────────────────────▶ │  Chorus SynthDef            │
+  │  - Macro modulation     │ ───────────────────────▶  │  Chorus SynthDef            │
   │  - 16 factory presets   │                           │  VSTPluginController        │
   │  - Keyboard (A-K keys)  │                           │       │                     │
   └─────────────────────────┘                           │       ▼                     │
